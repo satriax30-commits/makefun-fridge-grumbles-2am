@@ -1,0 +1,1 @@
+{"description":"What the Fridge Grumbles at 2 AM — one-line complaint from a refrigerator at 2 AM","license":"MIT","main":"main.ts","name":"makefun-fridge-grumbles-2am","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
